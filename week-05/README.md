@@ -18,7 +18,7 @@
 
 | Problem | File Name | Status |
 |---|---|---|
-| WAP that will take 9 integers into a 3 by 3 array (2D) and show them as traditional matrix view. | problem-01.c |[X]|
+| WAP that will take 9 integers into a 3 by 3 array (2D) and show them as traditional matrix view. | problem-01.c |:white_check_mark:|
 | Problem 02 | problem-02.c | |
 | Problem 03 | problem-03.c | |
 
