@@ -3,8 +3,8 @@
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| problem-01 | Syntax | Missed ';' | Fixed it by putting ';'  where it is expected|
-| | Logical | | |
+| problem-01 | Syntax | Missing ';' | Fixed it by putting ';'  where it is expected|
+| problem-02 | Logical |Incorrect subtraction order during determinant's even iterations | Corrected the subtraction order by using a ternary operator in 'sol' |
 | | Runtime | | |
 
 ## My Most Important Mistake
