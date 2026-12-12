@@ -30,4 +30,5 @@ See [PROGRESS.md](PROGRESS.md).
 
 ## My Learning Goal
 
-Through this course, I wish to learn programming structures and how they interact with others and be efficient on it.
+Write a few sentences about what you
+want to achieve through this course.
