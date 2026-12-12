@@ -30,6 +30,5 @@
 
 ## Challenges Faced
 
-Write about the concepts or problems
-you found difficult.
+1. I found problem-02 a little difficult. I had to spend some time to figure out the general logic to find the determinant and apply it in code. I also faced some small mistakes, that gave wrong answers, which was difficult to identify without using debugs.
 
