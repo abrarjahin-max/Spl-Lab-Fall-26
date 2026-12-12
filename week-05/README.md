@@ -24,11 +24,11 @@
 
 ## Key Learning Points
 
-1.
-2.
-3.
+1. Learned how to calculate a 3x3 determinant using a loop.
+2. Practiced using the Ternary operator.
+3. Practiced using 2d arrays.
 
 ## Challenges Faced
 
-1. I found problem-02 a little difficult. I had to spend some time to figure out the general logic to find the determinant and apply it in code. I also faced some small mistakes, that gave wrong answers, which was difficult to identify without using debugs.
+1. I found problem-02 a little difficult. I had to spend some time figuring out the general logic for calculating a determinant and implementing it in code. I also made some small mistakes that produced incorrect results, which were difficult to identify without debugging.
 
