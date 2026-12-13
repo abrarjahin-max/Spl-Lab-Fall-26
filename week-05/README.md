@@ -2,17 +2,17 @@
 # Week 05 – Weekly Practice Log
 
 ## Topics Covered
-- 
-- 
+- String
+- Array
 - 
 
 ## Practice Summary
 
 | Description | Count |
 |---|---|
-| Problems assigned | |
-| Problems attempted | |
-| Problems solved | |
+| Problems assigned | 03 |
+| Problems attempted | 03 |
+| Problems solved | 03 |
 
 ## Problem List
 

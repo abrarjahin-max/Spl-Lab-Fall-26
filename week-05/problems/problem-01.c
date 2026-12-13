@@ -2,7 +2,6 @@
 
 int main()
 {
-
     int n[9];
     int k = 0;
     int arr[3][3];
