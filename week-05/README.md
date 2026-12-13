@@ -20,7 +20,7 @@
 |---|---|---|
 | WAP that will take 9 integers into a 3 by 3 array (2D) and show them as traditional matrix view. | problem-01.c | :white_check_mark:|
 | WAP that will take inputs of a 3 by 3 matrix into a 2D array. Now find the determinant of this matrix. | problem-02.c | :white_check_mark: |
-| WAP in C to convert lowercase string to uppercase. | problem-03.c | |
+| WAP in C to convert lowercase string to uppercase. | problem-03.c | :white_check_mark: |
 
 ## Key Learning Points
 
